@@ -23,7 +23,7 @@
   },
   "dependencies": {
     "@finessepay/shared": "workspace:*",
-    "@stellar/stellar-sdk": "^13.1.0"
+    "@stellar/stellar-sdk": "^17.0.1"
   },
   "devDependencies": {
     "eslint": "^9.21.0",
