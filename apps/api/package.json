@@ -14,7 +14,7 @@
     "typecheck": "tsc -p tsconfig.json --noEmit"
   },
   "dependencies": {
-    "@fastify/cors": "^10.0.2",
+    "@fastify/cors": "^11.3.0",
     "@finessepay/shared": "workspace:*",
     "@finessepay/stellar": "workspace:*",
     "dotenv": "^16.4.7",
